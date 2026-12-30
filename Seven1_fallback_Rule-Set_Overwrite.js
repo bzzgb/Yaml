@@ -89,7 +89,7 @@ function main(config) {
     "fake-ip-range6": "2001:2::1/48",
     "fake-ip-filter-mode": "blacklist",
     "fake-ip-filter": ["+.lan","+.local","rule-set:cn_domain","rule-set:add_cn_domain"],
-    "default-nameserver": ["114.114.114.114","223.5.5.5"],
+    "default-nameserver": ["218.2.2.2","218.4.4.4"],
     nameserver: ["https://dns.alidns.com/dns-query","https://doh.pub/dns-query"]
   };
 
